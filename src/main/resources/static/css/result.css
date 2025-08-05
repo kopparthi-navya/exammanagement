@@ -1,0 +1,56 @@
+/* General Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url('/images/img4.jpg');
+	background-repeat: no-repeat;
+	background-size: cover;
+    margin: 0;
+    padding: 40px;
+    color: #333;
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-top: 100px;
+}
+
+/* Result Info Block */
+p {
+    font-size: 18px;
+    margin: 15px auto;
+    max-width: 500px;
+    background-color: #ffffff;
+    padding: 12px 20px;
+    border-left: 6px solid #3498db;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Score Highlight */
+span {
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* Back Link */
+a {
+    display: block;
+    text-align: center;
+    margin-top: 30px;
+    font-size: 16px;
+    text-decoration: none;
+    color: white;
+    background-color: #3498db;
+    padding: 10px 20px;
+    border-radius: 6px;
+    width: 200px;
+    margin-left: auto;
+    margin-right: auto;
+    transition: background 0.3s ease;
+}
+
+a:hover {
+    background-color: #2c80b4;
+}

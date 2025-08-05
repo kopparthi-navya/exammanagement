@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" th:href="@{/css/result.css}">
+</head>
+<body>
+
+    <h2>Exam Result</h2>
+
+    <!-- ✅ Exam Title -->
+    <p>
+        <strong>Exam:</strong>
+        <span th:text="${result.attempt.exam.title}"></span>
+    </p>
+
+    <!-- ✅ Score format -->
+    <p>
+        Score:
+        <span th:text="${result.score} + '/' + ${result.attempt.exam.totalMarks}"></span>
+    </p>
+
+    <!-- ✅ Percentage (formatted to 2 decimal places) -->
+    <p>
+        Percentage:
+        <span th:text="${#numbers.formatDecimal(result.percentage, 1, 2)}"></span>%
+    </p>
+
+    <!-- ✅ Grade -->
+    <p>
+        Grade:
+        <span th:text="${result.grade}"></span>
+    </p>
+
+    <!-- ✅ Time Taken -->
+    <p>
+        Time Taken:
+        <span th:text="${result.timeTaken}"></span>
+    </p>
+
+    <!-- ✅ Redirect to register page -->
+    <a th:href="@{/register}">Back to Exam</a>
+
+</body>
+</html>

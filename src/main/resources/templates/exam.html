@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Available Exams</title>
+    <link rel="stylesheet" th:href="@{/css/exam.css}">
+</head>
+<body>
+    <h2>Available Exams</h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Total Marks</th>
+                <th>Duration (mins)</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr th:each="exam : ${exams}">
+                <td th:text="${exam.title}"></td>
+                <td th:text="${exam.totalMarks}"></td>
+                <td th:text="${exam.durationMinutes}"></td>
+                <td>
+                    <!-- 🔁 Directly start the exam on button click -->
+                    <a th:href="@{'/exam/start/' + ${exam.examId} + '/user/' + ${userId}}">
+                        <button>Start Exam</button>
+                    </a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br/>
+    <a href="/"><button class="back">Back to Home</button></a>
+</body>
+</html>

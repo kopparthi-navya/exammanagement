@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Attempt Exam</title>
+    <link rel="stylesheet" th:href="@{/css/attempt-exam.css}">
+</head>
+<body>
+
+<h2>Attempt Exam</h2>
+
+<!-- Wrapper object is "answers" (AnswerFormWrapper) -->
+<form th:action="@{/submit}" method="post" th:object="${answers}">
+
+    <!-- Bound attemptId -->
+    <input type="hidden" th:field="*{attemptId}" />
+
+    <!-- Iterate through the list of answers -->
+    <div th:each="answer, stat : *{answers}">
+        <!-- Hidden answerId -->
+        <input type="hidden" th:field="*{answers[__${stat.index}__].answerId}" />
+
+        <!-- Hidden questionId -->
+        <input type="hidden" th:field="*{answers[__${stat.index}__].question.questionId}" />
+
+        <!-- ✅ Display Question Number and Text -->
+        <p>
+            <strong>Question [[${stat.index + 1}]]:</strong>
+            <span th:text="*{answers[__${stat.index}__].question.questionText}">Question?</span>
+        </p>
+
+        <!-- Options -->
+        <label>
+            <input type="radio" th:field="*{answers[__${stat.index}__].selectedOption}" value="A" />
+            <span th:text="*{answers[__${stat.index}__].question.optionA}">Option A</span>
+        </label><br/>
+
+        <label>
+            <input type="radio" th:field="*{answers[__${stat.index}__].selectedOption}" value="B" />
+            <span th:text="*{answers[__${stat.index}__].question.optionB}">Option B</span>
+        </label><br/>
+
+        <label>
+            <input type="radio" th:field="*{answers[__${stat.index}__].selectedOption}" value="C" />
+            <span th:text="*{answers[__${stat.index}__].question.optionC}">Option C</span>
+        </label><br/>
+
+        <label>
+            <input type="radio" th:field="*{answers[__${stat.index}__].selectedOption}" value="D" />
+            <span th:text="*{answers[__${stat.index}__].question.optionD}">Option D</span>
+        </label><br/>
+
+        <hr/>
+    </div>
+
+    <button type="submit">Submit Exam</button>
+</form>
+
+</body>
+</html>

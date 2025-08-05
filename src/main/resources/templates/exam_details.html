@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Exam Details</title>
+	<link rel="stylesheet" th:href="@{/css/exam_details.css}"/>
+</head>
+<body>
+    <h2 th:text="'Exam: ' + ${exam.title}"></h2>
+    <p>Total Marks: <span th:text="${exam.totalMarks}"></span></p>
+    <p>Duration: <span th:text="${exam.durationMinutes}"></span> minutes</p>
+
+    <!-- This sends a GET request to /exams/{examId}/attempt?userId=... -->
+    <form th:action="@{'/exams/' + ${exam.examId} + '/attempt'}" method="get">
+        <label>Enter User ID:</label>
+        <input type="number" name="userId" required />
+        <button type="submit">Start Exam</button>
+    </form>
+</body>
+</html>

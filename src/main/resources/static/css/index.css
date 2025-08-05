@@ -1,0 +1,81 @@
+/* General Page Style */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    /*background-color: #f2f6fc;*/
+	background-image: url("/images/img2.jpg");
+	background-repeat: no-repeat;
+	background-size: cover;
+
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+/* Page Container */
+.container {
+    margin-top: 100px;
+}
+
+/* Main Heading */
+h1 {
+    font-size: 2.5em;
+    color: rgb(255, 0, 128);
+    margin-bottom: 30px;
+	margin-left: 100px;
+	
+}
+
+/* Link Button */
+a {
+    display: inline-block;
+    padding: 12px 25px;
+    color: rgb(0, 128, 0);
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+	margin-left: 500px;
+	margin-top: 40px;
+}
+button{
+	background-color: darkolivegreen;
+	padding: 12px;
+	color: rgb(255, 255, 255);
+}
+button:hover{
+	background-color: blue;
+}
+h2 {
+	color: rgb(0, 255, 255);
+	font-size: 30px;
+
+	}
+	li{
+		max-width: 950px;         /* Limit line width for better readability */
+		    margin: 5px auto;        /* Center and add vertical spacing */
+		    line-height: 1.8;         /* Increase line spacing */
+		    font-size: 20px;       /* Slightly larger text */
+		    color: #f0f0f0;           /* Light text for dark background */
+		    text-align: justify;      /* Neat alignment of both left and right */
+		    padding: 0 20px; 
+			margin-left: 570px; 
+	}
+/*p{
+	color: aliceblue;
+	font-size: 15px;
+	margin-left: 700px;
+
+}*/
+p {
+    max-width: 950px;         /* Limit line width for better readability */
+    margin: 20px auto;        /* Center and add vertical spacing */
+    line-height: 1.8;         /* Increase line spacing */
+    font-size: 20px;       /* Slightly larger text */
+    color: #f0f0f0;           /* Light text for dark background */
+    text-align: justify;      /* Neat alignment of both left and right */
+    padding: 0 20px; 
+	margin-left: 570px;         /* Padding for small screen spacing */
+}
+
+a:hover {
+    color: blue;
+}

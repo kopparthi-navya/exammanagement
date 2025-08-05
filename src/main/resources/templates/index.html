@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Online Exam System</title>
+    <link rel="stylesheet" th:href="@{/css/index.css}">
+</head>
+<body>
+    <h1>Welcome to the Real-Time Exam Portal</h1>
+
+    <h2>Online Exam System</h2>
+
+    <p>
+        Take exams anytime, anywhere. Our platform allows students to:
+    </p>
+    <ul>
+        <li>Register easily</li>
+        <li>View available exams</li>
+        <li>Attempt exams with a timer</li>
+        <li>Submit answers and view results instantly</li>
+    </ul>
+
+    <!-- ✅ Use user.userId instead of userId -->
+    <a th:href="@{'/exams?userId=' + ${user.userId}}">
+        <button>Go to Exams</button>
+    </a>
+</body>
+</html>

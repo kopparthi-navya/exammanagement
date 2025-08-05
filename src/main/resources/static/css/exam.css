@@ -1,0 +1,61 @@
+/* Exam Table Page Styling */
+body{
+	/*background-image: url('/images/img.jpeg');
+	background-repeat: no-repeat;
+	background-size: cover;*/
+	background-color: aliceblue;
+}
+h2 {
+    color: rgb(0, 64, 128);
+    margin-top: 40px;
+    text-align: center;
+}
+
+table {
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    box-shadow: 0 0 10px rgb(128, 255, 255);
+    background-color:transparent;
+	
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+	color: rgb(0, 0, 0);
+}
+
+th {
+    background-color: rgb(0, 128, 128);
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+
+tr:hover {
+    background-color: rgb(192, 192, 192);
+}
+
+a {
+    text-decoration: none;
+    
+    
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+button{
+	background-color: #218838;
+	padding: 5px;
+	color: aliceblue;
+	
+}
+.back{
+	margin-left: 703px;
+}
+
+
+/*a:hover {
+    background-color: #218838;
+}*/
